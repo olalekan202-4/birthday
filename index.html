@@ -953,15 +953,13 @@
             const sisterPhoto = document.getElementById('sisterPhoto');
             const photoFrame = document.getElementById('photoFrame');
             const heartIcon = photoFrame.querySelector('i');
-            
-            // Try multiple possible file names and locations
+           
             const possiblePaths = [
                 'mysis.jpeg',
                 'mysis2.jpeg',
                 
             ];
-            
-            // Try each path until one works
+          
             let imageLoaded = false;
             possiblePaths.forEach(path => {
                 const img = new Image();
@@ -979,7 +977,7 @@
                 img.src = path;
             });
             
-            // If no image loads after 1 second, show a fallback
+           
             setTimeout(() => {
                 if (!imageLoaded) {
                     heartIcon.style.color = 'var(--secondary)';
